@@ -33,7 +33,7 @@ export const profile = {
   /** Appointment start, from the résumé table. */
   since: '2026/08',
   portrait: {
-    src: '/images/portrait/portrait-hsiao-yu-wang.jpg',
+    src: '/images/portrait/portrait-hsiao-yu-wang-2026.webp',
     alt: {
       zh: '王孝裕博士個人照',
       en: 'Portrait of Dr. Hsiao-Yu Wang',
