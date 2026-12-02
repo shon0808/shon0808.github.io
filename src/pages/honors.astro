@@ -51,5 +51,5 @@ const description: L = {
 
   <h2><Bi text={{ zh: '社會責任', en: 'Outreach' }} /></h2>
   <p><Bi text={outreachNote} /></p>
-  <Gallery items={outreach} />
+  {outreach.length > 0 && <Gallery items={outreach} />}
 </Base>

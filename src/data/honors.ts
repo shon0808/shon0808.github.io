@@ -152,10 +152,9 @@ export const outreachNote: L = {
   en: 'Science and technology activities at elementary and junior-high schools in rural areas. The deck gives that sentence only: no school list and no session count. There is also the 2025 Ministry of Education USR seed project “healthy air, sustainable environment” (NT$150,000), listed on the industry page.',
 };
 
-export const outreach: Photo[] = [1, 2, 3, 4, 5].map((n) => ({
-  src: `/images/outreach/usr-stem-education-0${n}.jpg`,
-  alt: {
-    zh: `偏鄉中小學科技教育活動照片 ${n}/5`,
-    en: `Rural school science-education visit ${n} of 5`,
-  },
-}));
+/**
+ * The deck’s five rural STEM / USR photos (usr-stem-education-01.jpg–05.jpg)
+ * are not shown. Every frame has a campaign- or councilor-style vest;
+ * 01 also prints 彰化縣議員. Kept on disk, not referenced.
+ */
+export const outreach: Photo[] = [];
