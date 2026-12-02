@@ -335,11 +335,22 @@ tr:last-child td { border-bottom: 0; }
 .logos img { height: 52px; width: auto; aspect-ratio: auto; object-fit: contain; background: #f8fafc; padding: 0.35rem 0.5rem; border-radius: 10px; }
 
 .hero-side {
-  display: flex; gap: 1rem; align-items: center; margin: 1.6rem 0 0.4rem;
+  display: flex; gap: 1.15rem; align-items: center; margin: 1.6rem 0 0.4rem;
   background: var(--glass); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.1rem;
   color: var(--muted); box-shadow: var(--shadow);
 }
-.hero-side img { width: 92px; height: auto; filter: drop-shadow(0 4px 10px rgba(37,99,235,0.25)); }
+.hero-side .shot { flex: none; width: 200px; }
+.hero-side img,
+.hero-side .shot img {
+  width: 200px;
+  height: 295px;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  filter: none;
+}
 
 /* Page head */
 .page-head { max-width: 50rem; margin: 1.5rem 0 1rem; }
